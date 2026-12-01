@@ -48,6 +48,17 @@ Symbol lookup:
 \end{center}
 ```
 
+```tex
+\usepackage{diagbox}
+\begin{center}
+\begin{tabular}{ c c c }
+ \diagbox{row title}{column title} & cell2 & cell3 \\ 
+ cell4 & cell5 & cell6 \\  
+ cell7 & cell8 & cell9    
+\end{tabular}
+\end{center}
+```
+
 ## Code
 
 ```tex

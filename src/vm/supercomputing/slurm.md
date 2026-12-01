@@ -22,6 +22,10 @@ see job statuses
 
 Output logs will be save to current directory.
 
+```bash
+salloc --nodes=1 --ntasks=1 --cpus-per-task=4 --mem=16G --time=01:00:00
+```
+
 ## Monitoring
 
 `srun –jobid=$your_job_id –pty /bin/bash`

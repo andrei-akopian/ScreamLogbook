@@ -83,3 +83,20 @@ main:
     # don't use labels
 .end_macro
 ```
+
+## MIDI Audio
+
+|Syscall code `$v0`|Type|
+|- | -|
+| 31 | MIDI out async |
+| (32) | (sleep) |
+| 33 | MIDI out sync (wait to finish) |
+
+with arguments for 31 and 33
+
+| Argument | Data |
+| - | - |
+| `$a0` | pitch 0-127 |
+| `$a1` | integer duration in milliseconds |
+| `$a2` | instrument (see [MIDI](../midi.md)) |
+| `$a3` | volume 0-127 |
