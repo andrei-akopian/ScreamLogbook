@@ -52,3 +52,18 @@ which basically freezes a ~40MiB SBCL runtime state (not exactly a normal execut
 ```lisp
 (EVAL (let ((var1 1) (var2 1)) (CONS '+ `(,var1 ,var2))))
 ```
+
+## Reading Files
+
+```lisp
+(with-open-file (stream "file.txt")
+  (format t "~a~%" (read-line stream)))
+```
+
+```lisp
+(parse-integer "123")
+```
+
+## Variables
+
+Assign with `setq` (set quote) for dynamic variables and `setf` for lexical (assign to end of pointer).
