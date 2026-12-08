@@ -69,8 +69,7 @@
     - [Asciinema](./getting-stuff-to-run/asciinema.md)
     - [Tar](./getting-stuff-to-run/tar.md)
 - [C++](./cpp/cpp.md)
-  - [FileIO](./cpp/file-io.md)
-  - 
+  - [FileIO](./cpp/file-io.md) 
 - [MIPS Assembly](./assembly/mips/index.md)
 - [MIDI](./assembly/midi.md)
 - [Java](./java/index.md)
