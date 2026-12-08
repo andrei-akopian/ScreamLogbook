@@ -100,3 +100,12 @@ with arguments for 31 and 33
 | `$a1` | integer duration in milliseconds |
 | `$a2` | instrument (see [MIDI](../midi.md)) |
 | `$a3` | volume 0-127 |
+
+## Math
+
+Remainder 
+```asm
+    div $t0 $t1 # divide $t1 by $t2
+    mfhi $t2 # store remainder to $t2
+    mflo $t3 # store quotient to $t2
+```
