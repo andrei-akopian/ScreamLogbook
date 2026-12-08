@@ -6,13 +6,19 @@ Also check [Shields.io](https://shields.io/) and [Github Special Files and Paths
 
 Brief description.
 
-Tooling: Python, etc. etc.
+Tooling: Python, etc. etc. 
+
+Which LLM model wrote it. Disclaimer which OS author uses, and how long the author used it for.
+
+```
+> [!WARNING] This project is mostly LLM written targeting MacOS. Author has used it for less than **1h**. Expect bugs.
+```
 
 Similar projects: [Awesome Readme](https://github.com/matiassingers/awesome-readme)
 
 ## [Demo](https://andrei-akopian.github.io/ScreamLogbook/git/readme-template.html)
 
-![Screenshot]()
+`![Screenshot]()`
 
 [Video](https://www.youtube.com/watch?v=E4WlUXrJgy4)
 
