@@ -20,6 +20,16 @@ Similar projects: [Awesome Readme](https://github.com/matiassingers/awesome-read
 
 `![Screenshot]()`
 
+or html straight into readme
+
+```html
+<div align="center">
+  <img src="docs/images/screenshot1.png" width="355" />
+  <img src="docs/images/screenshot1.png" width="355" />
+  <img src="docs/images/screenshot1.png" width="355" />
+</div>
+```
+
 [Video](https://www.youtube.com/watch?v=E4WlUXrJgy4)
 
 ## Table of Contents
