@@ -123,6 +123,7 @@
   - [Oracle](./vm/hosts/oracle/index.md)
   - [Codex Remote Control](./vm/remote-control/codex.md)
   - [Slurm](./vm/supercomputing/slurm.md)
+  - [Tmux](./vm/tmux.md)
 - [Test Files](./test_files.md)
 - [Data Science Basics](./datascience_basics.md)
 - [Protobuf](./protobuf/index.md)
@@ -133,6 +134,11 @@
         - [Subagents](./llms/agent-harnesses/opencode/subagents.md)
     - [AGENTS.md](./llms/agent-harnesses/agentsmd.md)
     - [Skills](./llms/agent-harnesses/skills.md)
+- [Formalizations](./formalizations/lean4/index.md)
+  - [Lean4](./formalizations/lean4/index.md)
+    - [Lean4](./formalizations/lean4/large_builds.md)
+  - [Rocq](./formalizations/rocq/index.md)
+  - [Dafny](./formalizations/dafny/index.md)
 
 ---
 
