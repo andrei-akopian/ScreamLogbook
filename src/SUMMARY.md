@@ -134,7 +134,7 @@
         - [Subagents](./llms/agent-harnesses/opencode/subagents.md)
     - [AGENTS.md](./llms/agent-harnesses/agentsmd.md)
     - [Skills](./llms/agent-harnesses/skills.md)
-- [Formalizations](./formalizations/lean4/index.md)
+- [Formalizations](./formalizations/index.md)
   - [Lean4](./formalizations/lean4/index.md)
     - [Lean4](./formalizations/lean4/large_builds.md)
   - [Rocq](./formalizations/rocq/index.md)
