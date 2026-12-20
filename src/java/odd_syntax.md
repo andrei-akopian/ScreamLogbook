@@ -16,3 +16,17 @@ class Main {
     }
 }
 ```
+
+## Spaces
+
+Stack Space - stack of function calls
+Heap Object Space - space for everything
+Heap Static Space - idk
+
+## Types
+
+reference type - a type based on a pointer, generally mutable, can be passed by reference (essentially stored as an object like `Integer`)
+
+`String` is a reference type.
+
+Two objects are equal according to `.equals` iff their `hashCode` is equal.
