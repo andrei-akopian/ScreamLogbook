@@ -52,6 +52,11 @@ Match User myusername
     KbdInteractiveAuthentication no
 ```
 
+test using `sudo sshd -t` and `sudo sshd -T -C user=<username> | grep -E "passwordauthentication|kbdinteractiveauthentication"`
+
+restart sshd with `sudo systemctl reload sshd`, and check that new configuration works.
+
+
 ## Userful Macros
 
 `ssh-newkey <user>@<host>` sets up a new key and an entry to `.ssh/config` in one command. Then grab `~/.ssh/id_ed25519_${user}_${host}.pub` and put it into `~/.ssh/authorized_keys` of the box you are trying to access.
