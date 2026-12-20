@@ -37,6 +37,20 @@ rclone sync /local/path mysftpremote:/remote/path
 
 Drop keys into `~/.ssh/authorized_keys`
 
+### Turning Off Password login
+
+`/etc/ssh/sshd_config.d/99-login.conf`
+
+```
+# for all users
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+
+# for a specific user
+Match User myusername
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+```
 
 ## Userful Macros
 
